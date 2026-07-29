@@ -1,0 +1,59 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Final Js Project</h1>
+    <h1>Library Management System</h1>
+    <input
+    type="text"
+    id="search"
+    placeholder="Search by Title, Author, Category or ISBN"
+    onkeyup="searchBook()"
+>
+
+<h3>Total Books: <span id="totalBooks">0</span></h3>
+
+    <div class="container">
+        <div class="form-box">
+            <search></search>
+            <input type="text" id="title" placeholder="Tittle">
+            <input type="text" id="author" placeholder="Author Name">
+            <input type="text" id="category" placeholder="Category">
+            <input type="text" id="isbn"n placeholder="ISBN Number">
+            <input type="number" id="year" placeholder="Publication Year">
+            <select id="status">
+            
+                <option value="Available">Available</option>
+                <option value="Issued">Issued</option>
+            </select>
+            <button id="addBtn">Add Book</button>
+        </div>
+        <table>
+                
+        <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Author</th>
+                    <th>Category</th>
+                    <th>ISBN</th>
+                    <th>Year</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="bookList">
+            </tbody>
+        </table>
+    </div>
+    <script src="app.js"></script>
+
+</body>
+</html>
+</body>
+</html>
